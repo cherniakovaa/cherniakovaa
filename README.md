@@ -22,6 +22,7 @@ Interesuje mnie rozwój w branży Web developmentu oraz Systemów Zarządzania T
 - [🐾 WordPress Website]( https://github.com/cherniakovaa/wordpress-site.git) – Strona internetowa w Wordpress z podstronami, blogiem i integracją sklepu WooCommerce.  
 - [🏛️ Joomla Website]( https://github.com/cherniakovaa/joomla-site.git) – Strona internetowa w Joomla z motywem Helix, podstronami i blogiem.  
 - [💧 Drupal Website]( https://github.com/cherniakovaa/drupal-site.git) – Strona internetowa w Drupal z motywem Olivero, podstronami i blogiem.
+- [🤖 Machine Learning]( https://github.com/cherniakovaa/ML-house-price-prediction.git) – Projekt zespołowy: trenowanie modelu do przewidywania cen mieszkań.
 
 ## Kontakt
 - ✉️ czerniakowaa@gmail.com  
