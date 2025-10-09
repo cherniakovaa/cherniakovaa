@@ -15,11 +15,13 @@ Interesuje mnie rozwój w branży Web developmentu oraz Systemów Zarządzania T
 - 🐘 **PHP:** Tworzenie własnych motywów Wordpress  
 - 📝 **Inne:** Git & GitHub  
 
-## Projekty
+## 🛠️ Projekty
 
-- [🃏 Tarot Reading Website](link_do_repo) – Python + Flask API, losowanie kart tarota  
-- [⚔️ Blacksmith RPG](link_do_repo) – Konsolowa gra RPG w Node.js  
-- [🐾 NaturalVet WordPress](link_do_repo) – Strona z naturalną karmą dla zwierząt, PHP + WordPress  
+- [🔮 Tarot Reading Website]( https://github.com/cherniakovaa/tarot-site.git) – Projekt zespołowy w Pythonie + Flask API: losowanie kart tarota i wyświetlanie wyniku wróżby.  
+- [💜 Custom WordPress Theme]( https://github.com/cherniakovaa/wordpress-theme.git) – Własny motyw WordPress dla strony NaturalVet z dostosowaną kolorystyką, układem i sekcjami startowymi.  
+- [🐾 WordPress Website]( https://github.com/cherniakovaa/wordpress-site.git) – Strona internetowa w Wordpress z podstronami, blogiem i integracją sklepu WooCommerce.  
+- [🏛️ Joomla Website]( https://github.com/cherniakovaa/joomla-site.git) – Strona internetowa w Joomla z motywem Helix, podstronami i blogiem.  
+- [💧 Drupal Website]( https://github.com/cherniakovaa/drupal-site.git) – Strona internetowa w Drupal z motywem Olivero, podstronami i blogiem.
 
 ## Kontakt
 - ✉️ czerniakowaa@gmail.com  
