@@ -18,7 +18,7 @@ Interesuje mnie rozwój w branży Web developmentu oraz Systemów Zarządzania T
 ## 🛠️ Projekty
 
 - [🔮 Tarot Reading Website]( https://github.com/cherniakovaa/tarot-site.git) – Projekt zespołowy w Pythonie + Flask API: losowanie kart tarota i wyświetlanie wyniku wróżby.  
-- [💜 Custom WordPress Theme]( https://github.com/cherniakovaa/wordpress-theme.git) – Własny motyw WordPress dla strony NaturalVet z dostosowaną kolorystyką, układem i sekcjami startowymi.  
+- [💜 Custom WordPress Theme]( https://github.com/cherniakovaa/wordpress-theme.git) – Własny motyw WordPress dla strony internetowej.  
 - [🐾 WordPress Website]( https://github.com/cherniakovaa/wordpress-site.git) – Strona internetowa w Wordpress z podstronami, blogiem i integracją sklepu WooCommerce.  
 - [🏛️ Joomla Website]( https://github.com/cherniakovaa/joomla-site.git) – Strona internetowa w Joomla z motywem Helix, podstronami i blogiem.  
 - [💧 Drupal Website]( https://github.com/cherniakovaa/drupal-site.git) – Strona internetowa w Drupal z motywem Olivero, podstronami i blogiem.
