@@ -1,38 +1,70 @@
-# 👋 Hi, I'm Anastasia Cherniakova
+# Anastasia Cherniakova
 
-I'm a Computer Science student interested in software development, web technologies, and practical IT projects.
+**Computer Science Student | Junior IT**
 
-## 👩‍💻 About Me
+## About Me
 
-* 🎓 Computer Science student at Collegium Da Vinci in Poznań
-* 💻 Practical experience in web development, WordPress, and manual application testing
-* 🐍 Experience with Python, PHP, APIs, and Machine Learning
-* 🗄️ Familiar with SQL and PostgreSQL
-* 🌐 Experience working with WordPress, Joomla, and Drupal
-* ☁️ Experience with data processing in Google Cloud
-* 🌱 Currently looking for opportunities to gain further professional experience in IT
+I'm a Computer Science student at Collegium Da Vinci in Poznań with practical experience in web development, WordPress, and manual application testing.
 
-## 🛠️ Skills
+I have worked on projects involving Python, APIs, Machine Learning, databases, and various Content Management Systems.
+
+I'm currently looking for an opportunity to gain professional experience in IT and develop my skills through real-world projects. I'm open to different roles and technology areas.
+
+## Skills
 
 * **Frontend:** HTML, CSS, JavaScript, UI/UX (Figma)
 * **Backend:** Python, PHP, C#, APIs
-* **Machine Learning:** Python, model training and data analysis
+* **Machine Learning:** Python, model training, data analysis
 * **Databases:** SQL, PostgreSQL
 * **CMS:** WordPress, Joomla, Drupal
 * **Cloud & Data:** Google Cloud
-* **Tools:** Git, GitHub, Linux
+* **Tools & Systems:** Git, GitHub, Linux
 
-## 🚀 Projects
+## Projects
 
-* 🔮 **Tarot Reading Website** — Team project built with Python and Flask API for drawing tarot cards and displaying the result.
-* 💜 **Custom WordPress Theme** — Custom WordPress theme developed using PHP and CSS.
-* 🐾 **WordPress Website** — Website built with WordPress, including multiple pages, a blog, and WooCommerce integration.
-* 🏛️ **Joomla Website** — Website created in Joomla using the Helix template, with multiple pages and a blog.
-* 💧 **Drupal Website** — Website created in Drupal using the Olivero theme, with multiple pages and a blog.
-* 🤖 **Machine Learning — House Price Prediction** — Team project focused on training a Machine Learning model to predict housing prices.
-* ☁️ **Google Cloud Data Project** — Data processing and transformation project using Google Cloud, including data visualization and reporting.
+### [Tarot Reading Website](https://github.com/cherniakovaa/tarot-site)
 
-## 📫 Contact
+A team project developed with Python and Flask API. The application allows users to draw tarot cards and displays the result of the reading.
 
-* ✉️ Email: [czerniakowaa@gmail.com](mailto:czerniakowaa@gmail.com)
-* 🔗 LinkedIn: [LinkedIn](YOUR_LINKEDIN_LINK)
+**Technologies:** Python, Flask, API
+
+### [Custom WordPress Theme](https://github.com/cherniakovaa/wordpress-theme)
+
+A custom WordPress theme developed as part of a web development project.
+
+**Technologies:** PHP, CSS, WordPress
+
+### [WordPress Website](https://github.com/cherniakovaa/wordpress-site)
+
+A WordPress website with multiple pages, a blog, and WooCommerce integration.
+
+**Technologies:** WordPress, WooCommerce
+
+### [Joomla Website](https://github.com/cherniakovaa/joomla-site)
+
+A website developed using Joomla and the Helix template, including multiple pages and a blog.
+
+**Technologies:** Joomla, Helix
+
+### [Drupal Website](https://github.com/cherniakovaa/drupal-site)
+
+A website developed using Drupal and the Olivero theme, including multiple pages and a blog.
+
+**Technologies:** Drupal, Olivero
+
+### [Machine Learning — House Price Prediction](https://github.com/cherniakovaa/ML-house-price-prediction)
+
+A team project focused on predicting rental housing prices using a Machine Learning model. The project uses the XGBoost algorithm and includes model training and hyperparameter optimization.
+
+**Technologies:** Python, Machine Learning, XGBoost, Jupyter Notebook
+
+## Education
+
+**Computer Science — Bachelor's degree in progress**
+Collegium Da Vinci, Poznań
+2023 – present
+
+## Contact
+
+* Email: **[czerniakowaa@gmail.com](mailto:czerniakowaa@gmail.com)**
+* LinkedIn: [LinkedIn](YOUR_LINKEDIN_URL)
