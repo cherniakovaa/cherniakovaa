@@ -1,70 +1,84 @@
-# Anastasia Cherniakova
 
-**Computer Science Student | Junior IT**
+# Anastasiia Cherniakova
+
+**Computer Science Student | Web Development & Software Testing**
 
 ## About Me
 
-I'm a Computer Science student at Collegium Da Vinci in Poznań with practical experience in web development, WordPress, and manual application testing.
+I'm a Computer Science student at Collegium Da Vinci in Poznań, Poland, with internship experience in web development and manual software testing.
 
-I have worked on projects involving Python, APIs, Machine Learning, databases, and various Content Management Systems.
+I work on web applications, user interfaces, databases, and software quality assurance. I'm currently developing OCHIVA, a collaborative project management platform, as part of my bachelor's degree project.
 
-I'm currently looking for an opportunity to gain professional experience in IT and develop my skills through real-world projects. I'm open to different roles and technology areas.
+I also use AI-powered tools to support software development, debugging, testing, and technical problem-solving.
 
-## Skills
+I'm looking for junior opportunities in web development, software testing, and related IT roles.
 
-* **Frontend:** HTML, CSS, JavaScript, UI/UX (Figma)
-* **Backend:** Python, PHP, C#, APIs
-* **Machine Learning:** Python, model training, data analysis
-* **Databases:** SQL, PostgreSQL
-* **CMS:** WordPress, Joomla, Drupal
-* **Cloud & Data:** Google Cloud
-* **Tools & Systems:** Git, GitHub, Linux
+## Technical Skills
 
-## Projects
+- **Frontend:** HTML, CSS, JavaScript, React, TypeScript (project experience)
+- **Backend:** Python, PHP, Flask, REST APIs (fundamentals)
+- **Databases:** SQL, PostgreSQL, Neon
+- **Software Testing:** Manual Testing, Functional Testing, Negative Testing, UI Testing, Retesting, Bug Reporting
+- **CMS:** WordPress, WooCommerce, Joomla, Drupal
+- **Data & Cloud:** Python, Machine Learning, XGBoost, Jupyter Notebook, Google Cloud
+- **Tools:** Git, GitHub, Docker, Docker Compose, VS Code, Linux, Figma, Chrome DevTools
+- **AI-Assisted Development:** ChatGPT, OpenAI Codex
 
-### [Tarot Reading Website](https://github.com/cherniakovaa/tarot-site)
+## Featured Projects
 
-A team project developed with Python and Flask API. The application allows users to draw tarot cards and displays the result of the reading.
+### [OCHIVA — Project Management Platform](https://github.com/cherniakovaa/OCHIVA)
 
-**Technologies:** Python, Flask, API
+**Bachelor's degree project | Team project | In development**
+
+A web-based platform designed to support project management, task organization, and communication within IT teams.
+
+My contributions include:
+
+- Developing user interfaces using React and TypeScript.
+- Implementing registration, login, and onboarding flows.
+- Developing email verification and account management functionality.
+- Working on user roles, permissions, and task visibility.
+- Developing project, task, and user management interfaces.
+- Collaborating on API integration, debugging, and software testing.
+
+**Project stack:** React, TypeScript, Vite, Python, FastAPI, PostgreSQL, REST API, Docker, Git.
+
+[View my contributions and pull requests](https://github.com/cherniakovaa/OCHIVA/pulls?q=is%3Apr+state%3Aclosed+author%3Acherniakovaa)
 
 ### [Custom WordPress Theme](https://github.com/cherniakovaa/wordpress-theme)
 
-A custom WordPress theme developed as part of a web development project.
+A custom WordPress theme created using PHP and CSS.
 
-**Technologies:** PHP, CSS, WordPress
+**Technologies:** WordPress, PHP, CSS.
 
 ### [WordPress Website](https://github.com/cherniakovaa/wordpress-site)
 
-A WordPress website with multiple pages, a blog, and WooCommerce integration.
+A multi-page website with a blog and WooCommerce integration.
 
-**Technologies:** WordPress, WooCommerce
+**Technologies:** WordPress, WooCommerce.
 
-### [Joomla Website](https://github.com/cherniakovaa/joomla-site)
+### [Tarot Reading Website](https://github.com/cherniakovaa/tarot-site)
 
-A website developed using Joomla and the Helix template, including multiple pages and a blog.
+A collaborative web application that uses a Flask API to provide virtual tarot card readings.
 
-**Technologies:** Joomla, Helix
+**Technologies:** Python, Flask, API.
 
-### [Drupal Website](https://github.com/cherniakovaa/drupal-site)
+### [Machine Learning — Rental Price Prediction](https://github.com/cherniakovaa/ML-house-price-prediction)
 
-A website developed using Drupal and the Olivero theme, including multiple pages and a blog.
+A team project focused on predicting housing rental prices using machine learning, including model training, hyperparameter optimization, and result analysis.
 
-**Technologies:** Drupal, Olivero
+**Technologies:** Python, XGBoost, Jupyter Notebook.
 
-### [Machine Learning — House Price Prediction](https://github.com/cherniakovaa/ML-house-price-prediction)
+## Additional Projects
 
-A team project focused on predicting rental housing prices using a Machine Learning model. The project uses the XGBoost algorithm and includes model training and hyperparameter optimization.
-
-**Technologies:** Python, Machine Learning, XGBoost, Jupyter Notebook
+- [Joomla Website](https://github.com/cherniakovaa/joomla-site) — a multi-page website built with Joomla and the Helix template.
+- [Drupal Website](https://github.com/cherniakovaa/drupal-site) — a website built with Drupal and the Olivero theme.
+- Google Cloud Data Project — data processing, transformation, visualization, and reporting.
 
 ## Education
 
-**Computer Science — Bachelor's degree in progress**
-Collegium Da Vinci, Poznań
-2023 – present
+**Collegium Da Vinci, Poznań, Poland**
 
-## Contact
+Bachelor's Degree in Computer Science (in progress)
 
-* Email: **[czerniakowaa@gmail.com](mailto:czerniakowaa@gmail.com)**
-* LinkedIn: [LinkedIn](YOUR_LINKEDIN_URL)
+2023 – Present
